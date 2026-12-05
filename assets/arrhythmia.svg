@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M140 270h110l45-85 72 170 62-125 60 40h110l58-100 50 160 50-60h110"/>
+<path d="M742 160c0-29 24-53 53-53 20 0 37 11 46 28 9-17 26-28 46-28 29 0 53 24 53 53 0 61-99 120-99 120s-99-59-99-120z"/>
+</g>
+<text x="170" y="402" font-size="42" fill="#173b64" font-family="Georgia, serif">Suppressing a rhythm signal did not save lives</text>
+</svg>

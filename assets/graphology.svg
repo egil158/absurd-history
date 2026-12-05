@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220 140h210l60 60v180H220z"/>
+<path d="M430 140v60h60"/>
+<path d="M265 240c36-58 74 72 110 0 18-36 36-42 58 2"/>
+<path d="M265 300c24-24 40-24 58 0s34 24 52 0 34-24 52 0"/>
+<path d="M580 145h280M580 220h250M580 295h210"/>
+</g>
+<text x="580" y="378" font-size="42" fill="#173b64" font-family="Georgia, serif">Trying to read personality from handwriting</text>
+</svg>

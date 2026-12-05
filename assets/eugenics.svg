@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="270" cy="176" r="34"/><path d="M270 210v85M223 258h94M236 370c12-41 36-62 34-75M304 370c-12-41-36-62-34-75"/>
+<circle cx="420" cy="176" r="34"/><path d="M420 210v85M373 258h94M386 370c12-41 36-62 34-75M454 370c-12-41-36-62-34-75"/>
+<circle cx="345" cy="118" r="24"/><path d="M305 142l-23 15M385 142l23 15"/>
+<path d="M545 145h275M545 220h245M545 295h205"/>
+<path d="M220 410h250"/>
+</g>
+<text x="545" y="376" font-size="42" fill="#173b64" font-family="Georgia, serif">Selective breeding of humans</text>
+</svg>

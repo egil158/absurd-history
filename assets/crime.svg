@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M295 126c52 0 94 42 94 94v60c0 52-42 94-94 94s-94-42-94-94v-60c0-52 42-94 94-94z"/>
+<path d="M260 211h70M248 253h94M265 294h60"/>
+<path d="M520 140h70v250h-70zM665 140h70v250h-70zM810 140h70v250h-70z" opacity=".65"/>
+<path d="M520 195h360M520 255h360M520 315h360" opacity=".65"/>
+</g>
+<text x="520" y="382" font-size="42" fill="#173b64" font-family="Georgia, serif">Trying to spot criminals from body features</text>
+</svg>

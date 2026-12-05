@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M215 176h70v70h-70zM285 176h70v70h-70zM250 246h70v70h-70zM180 246h70v70h-70z" opacity=".85"/>
+<path d="M520 176c0-44 36-80 80-80 30 0 56 17 70 42 14-25 40-42 70-42 44 0 80 36 80 80 0 92-150 182-150 182S520 268 520 176z"/>
+<path d="M760 150h190M760 220h165M760 290h135"/>
+</g>
+<text x="760" y="370" font-size="42" fill="#173b64" font-family="Georgia, serif">Hormones once sold as heart protection</text>
+</svg>

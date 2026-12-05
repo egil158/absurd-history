@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="250" cy="160" r="28"/><circle cx="390" cy="160" r="28"/><circle cx="320" cy="285" r="28"/><path d="M250 188v42M390 188v42M320 313v42M250 230h140M320 230v27"/>
+<path d="M560 153c35-41 80-63 136-63 77 0 141 46 172 124-13-8-28-13-45-13-47 0-85 38-85 85 0 21 8 40 20 54-16 8-34 13-53 13-65 0-119-49-126-112-43-3-77-39-77-83 0-46 37-83 83-83 17 0 33 5 47 14"/>
+</g>
+<text x="180" y="415" font-size="42" fill="#173b64" font-family="Georgia, serif">Family resemblance turned into disease heredity claims</text>
+</svg>
