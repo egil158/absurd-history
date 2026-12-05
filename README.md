@@ -2,7 +2,7 @@
 
 A standalone, single-page GitHub Pages site.
 
-Sixteen historical topics in chronological order, from 1839 to 1998 (including research traditions that continued later). Each includes a plain-language overview, the calculations used, and linked papers or historical sources. Cancer research is summarized in one short box with five brief examples and selected references. The summaries focus on historical research claims and calculations; linked sources may include later historical or follow-up publications.
+Seventeen historical topics in chronological order, from 1839 to 1998 (including research traditions that continued later). Each includes a plain-language overview, the calculations used, and linked papers or historical sources. Cancer research is summarized in one short box with five brief examples and selected references. The summaries focus on historical research claims and calculations; linked sources may include later historical or follow-up publications.
 
 Upload index.html to the repository root and enable GitHub Pages. No build step or dependencies.
 
