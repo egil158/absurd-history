@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<rect x="180" y="150" width="160" height="220" rx="20"/>
+<path d="M215 185h90v150h-90z"/>
+<path d="M460 245c42-44 104-44 146 0M454 192c76-82 192-82 268 0M545 305c16 0 28 12 28 28 0 12-8 24-20 27l-2 22"/>
+<circle cx="551" cy="392" r="8" fill="#173b64"/>
+<path d="M758 146h276M758 224h224M758 302h188"/>
+</g>
+<text x="758" y="380" font-size="42" fill="#173b64" font-family="Georgia, serif">Using probability to argue for telepathy</text>
+</svg>

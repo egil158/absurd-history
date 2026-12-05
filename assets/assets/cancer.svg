@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M245 158c58 0 105 47 105 105 0 81-105 162-105 162s-105-81-105-162c0-58 47-105 105-105z"/>
+<path d="M245 199v110M190 254h110"/>
+<circle cx="590" cy="186" r="34"/><circle cx="690" cy="240" r="34"/><circle cx="590" cy="294" r="34"/><circle cx="490" cy="240" r="34"/><circle cx="640" cy="342" r="28"/>
+</g>
+<text x="770" y="262" font-size="42" fill="#173b64" font-family="Georgia, serif">Many failed paths in cancer research</text>
+</svg>

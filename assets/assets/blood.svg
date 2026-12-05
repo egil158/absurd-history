@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M280 125c0 0-78 104-78 156 0 48 39 87 87 87s87-39 87-87c0-52-78-156-78-156h-18z"/>
+<text x="235" y="288" font-size="72" fill="#173b64" font-family="Georgia, serif">ABO</text>
+<path d="M485 145h280M485 220h250M485 295h220"/>
+</g>
+<text x="485" y="378" font-size="42" fill="#173b64" font-family="Georgia, serif">Four blood types used as personality categories</text>
+</svg>

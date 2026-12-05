@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M250 185c0-53 43-96 96-96h92c53 0 96 43 96 96v52c0 35-19 65-47 82v48c0 21-17 38-38 38H335c-21 0-38-17-38-38v-48c-28-17-47-47-47-82v-52z"/>
+<circle cx="362" cy="219" r="33"/><circle cx="422" cy="219" r="33"/>
+<path d="M392 254l-24 36h48zM340 332h104M340 364h104"/>
+<path d="M668 146h276M668 224h230M668 302h190"/>
+</g>
+<text x="668" y="380" font-size="42" fill="#173b64" font-family="Georgia, serif">Skull measurements used to rank people</text>
+</svg>

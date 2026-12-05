@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#f7f8fa"/>
+<rect x="70" y="70" width="1060" height="380" rx="28" fill="#fff" stroke="#d9dfe6"/>
+<g fill="none" stroke="#173b64" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="290" cy="250" r="110"/>
+<circle cx="290" cy="250" r="58"/>
+<path d="M290 140v220M180 250h220"/>
+<circle cx="462" cy="160" r="22"/><circle cx="508" cy="330" r="15"/><circle cx="1000" cy="180" r="12"/><circle cx="1050" cy="255" r="16"/>
+<path d="M610 145h280M610 220h240M610 295h210"/>
+</g>
+<text x="610" y="378" font-size="42" fill="#173b64" font-family="Georgia, serif">Looking for athletes in the positions of planets</text>
+</svg>
